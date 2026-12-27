@@ -145,7 +145,7 @@ export const OpeningGate: React.FC<OpeningGateProps> = ({ onAccept }) => {
                       animate={nudgeTiny ? { x: [0, 5, -5, 3, 0] } : {}}
                       transition={{ duration: 0.32 }}
                       aria-label="Decline (tiny button)"
-                      title="Give me a chance!"
+                      title="Come on, make a wish!"
                     >
                       <span className="sr-only">{step.declineLabel}</span>
                     </motion.button>

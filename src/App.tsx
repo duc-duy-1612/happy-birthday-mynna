@@ -36,7 +36,7 @@ export const App: React.FC = () => {
   const handleAcceptOpening = useCallback(() => {
     setIsFinale(false);
     setScene('greeting');
-    setLiveStatus('Happy birthday, darling! Greeting screen opened.');
+    setLiveStatus('Happy birthday, mynna! Greeting screen opened.');
   }, []);
 
   const handleEnterHub = useCallback(() => {
@@ -54,7 +54,7 @@ export const App: React.FC = () => {
       return next;
     });
     const labels: Record<ModalId, string> = {
-      music: "Music player opened: You're beautiful playlist.",
+      music: 'Music player opened: Birthday Vibes playlist.',
       seasons: 'Photo scrapbook opened: your Seasons.',
       letter: 'Birthday letter opened.',
       surprise: 'Birthday portrait and wishes opened.',
@@ -70,7 +70,7 @@ export const App: React.FC = () => {
       setFinaleGlow(true);
       setIsFinale(true);
       setScene('greeting');
-      setLiveStatus('Returned to happy birthday, darling! finale greeting.');
+      setLiveStatus('Returned to happy birthday, mynna! finale greeting.');
       window.setTimeout(() => setFinaleGlow(false), 620);
       return;
     }

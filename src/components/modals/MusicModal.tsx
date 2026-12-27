@@ -45,7 +45,7 @@ export const MusicModal: React.FC<MusicModalProps> = ({ onClose }) => {
     return () => {
       window.clearTimeout(timer);
       unsub();
-      // Stop playlist song and seamlessly resume Pink Sweat$ - At My Worst where it left off
+      // Stop playlist song and seamlessly resume Bruno Mars - Count On Me where it left off
       audioManager.stopTrackAndResumeBg();
     };
   }, []);
@@ -88,14 +88,14 @@ export const MusicModal: React.FC<MusicModalProps> = ({ onClose }) => {
   };
 
   return (
-    <RetroModal title="You're beautiful playlist" onClose={onClose} className="modal-music">
+    <RetroModal title="Birthday Vibes playlist" onClose={onClose} className="modal-music">
       <div className="music-split">
         {/* Left Panel: Spotify-styled green playlist card */}
         <div className="spotify-card">
           <div className="spotify-card-header">
             <img
               src={PLAYLIST_META.coverUrl}
-              alt="You're beautiful playlist cover"
+              alt="Birthday Vibes playlist cover"
               className="spotify-cover"
             />
 

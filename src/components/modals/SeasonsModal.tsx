@@ -77,11 +77,7 @@ export const SeasonsModal: React.FC<SeasonsModalProps> = ({ onClose }) => {
                   <img
                     src={lightboxPhoto.src}
                     alt={lightboxPhoto.alt}
-                    className={
-                      lightboxPhoto.id === 's4'
-                        ? 'seasons-lightbox-img seasons-lightbox-img--contain'
-                        : 'seasons-lightbox-img'
-                    }
+                    className="seasons-lightbox-img"
                   />
                 </span>
                 <p className="seasons-lightbox-caption">{lightboxPhoto.caption}</p>

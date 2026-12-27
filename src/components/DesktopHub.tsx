@@ -102,7 +102,7 @@ export const DesktopHub: React.FC<DesktopHubProps> = ({
             </motion.button>
             {visitedModals.has(item.id) && (
               <span className="hub-visited-heart" aria-label="Opened" title="Opened">
-                ♥
+                ★
               </span>
             )}
           </motion.div>

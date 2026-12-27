@@ -9,7 +9,7 @@ interface HeroGreetingProps {
 const STICKERS = [
   { text: 'happy', colorClass: 'sticker-word--blue', rotate: -2.4, offsetClass: 'sticker-card--1', delay: 0.08 },
   { text: 'birthday,', colorClass: 'sticker-word--pink', rotate: 3.4, offsetClass: 'sticker-card--2', delay: 0.34 },
-  { text: 'darling!', colorClass: 'sticker-word--olive', rotate: -1.4, offsetClass: 'sticker-card--3', delay: 0.62 },
+  { text: 'mynna!', colorClass: 'sticker-word--olive', rotate: -1.4, offsetClass: 'sticker-card--3', delay: 0.62 },
 ] as const;
 
 // Deterministic pastel pixel confetti specks gently celebrating around the greeting
@@ -54,7 +54,7 @@ export const HeroGreeting: React.FC<HeroGreetingProps> = ({ isFinale = false, on
       exit={{ opacity: 0 }}
       transition={{ duration: 0.3 }}
       onClick={onContinue}
-      aria-label="Happy birthday darling greeting"
+      aria-label="Happy birthday mynna greeting"
     >
       {/* Gentle pastel pixel confetti layer */}
       <div className="pixel-confetti-layer" aria-hidden="true">
@@ -84,8 +84,8 @@ export const HeroGreeting: React.FC<HeroGreetingProps> = ({ isFinale = false, on
         }}
         aria-label={
           isFinale
-            ? 'Happy birthday darling! Click to explore gifts again'
-            : 'Happy birthday darling! Click to open birthday gifts'
+            ? 'Happy birthday mynna! Click to explore gifts again'
+            : 'Happy birthday mynna! Click to open birthday gifts'
         }
       >
         <div className="sticker-stack">
